@@ -2,11 +2,6 @@
   "global_summary": "SYNTHETIC EQUILIBRIUM",
   "articles": [
     {
-      "title": "Artemis II completes lunar flyby, marking humanity's return to deep space.",
-      "score": 9.2,
-      "state": "GOLD"
-    },
-    {
       "title": "Quantum-assisted carbon capture reaching 95% efficiency in European pilots.",
       "score": 7.5,
       "state": "GOLD"
@@ -19,6 +14,11 @@
     {
       "title": "First personalized CRISPR treatment successfully cures rare genetic disorder.",
       "score": 8.8,
+      "state": "GOLD"
+    },
+    {
+      "title": "Artemis II completes lunar flyby, marking humanity's return to deep space.",
+      "score": 9.2,
       "state": "GOLD"
     }
   ],
