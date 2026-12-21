@@ -2,13 +2,18 @@
   "global_summary": "SYNTHETIC EQUILIBRIUM",
   "articles": [
     {
-      "title": "New 'folding' hardware forms dominate the 2026 mobile market.",
-      "score": 0.8,
-      "state": "RAINBOW"
+      "title": "Artemis II completes lunar flyby, marking humanity's return to deep space.",
+      "score": 9.2,
+      "state": "GOLD"
     },
     {
-      "title": "Companies shift AI focus from 'hype' to measurable ROI.",
-      "score": -0.5,
+      "title": "Global High Seas Treaty officially ratified, protecting 30% of world oceans.",
+      "score": 8.0,
+      "state": "GOLD"
+    },
+    {
+      "title": "New 'folding' hardware forms dominate the 2026 mobile market.",
+      "score": 0.8,
       "state": "RAINBOW"
     },
     {
@@ -20,6 +25,11 @@
       "title": "NASA Nancy Grace Roman Telescope fully assembled and awaiting fall launch.",
       "score": 1.2,
       "state": "RAINBOW"
+    },
+    {
+      "title": "Major 1.5\u00b0C climate overshoot predicted for the 2025-2029 window.",
+      "score": -8.8,
+      "state": "RED"
     }
   ],
   "ml_metrics": {
